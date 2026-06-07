@@ -1,0 +1,41 @@
+Algorithme Analyse_Phrase
+Variables
+    ch : Caractère
+    longueur : Entier
+    nb_mots : Entier
+    nb_voyelles : Entier
+Début
+    longueur <- 0
+    nb_mots <- 0
+    nb_voyelles <- 0
+
+    Ecrire("Entrez la phrase caractère par caractère (terminez par un point) :")
+    
+    Lire(ch)
+
+    Tant que ch <> '.' Faire
+        
+        longueur <- longueur + 1
+
+        Si ch = ' ' Alors
+            nb_mots <- nb_mots + 1
+        FinSi
+
+        Si ch = 'a' Ou ch = 'e' Ou ch = 'i' Ou ch = 'o' Ou ch = 'u' Ou ch = 'y' Ou
+           ch = 'A' Ou ch = 'E' Ou ch = 'I' Ou ch = 'O' Ou ch = 'U' Ou ch = 'Y' Alors
+            nb_voyelles <- nb_voyelles + 1
+        FinSi
+
+        Lire(ch)
+        
+    FinTant que
+
+    longueur <- longueur + 1
+    Si longueur > 1 Alors
+        nb_mots <- nb_mots + 1
+    FinSi
+
+    Ecrire("La longueur de la phrase est : ", longueur)
+    Ecrire("Le nombre de mots est : ", nb_mots)
+    Ecrire("Le nombre de voyelles est : ", nb_voyelles)
+Fin
